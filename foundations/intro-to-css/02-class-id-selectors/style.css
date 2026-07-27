@@ -1,1 +1,20 @@
 /* Add CSS Styling */
+.light-pink {
+    background-color: hsl(0, 100%, 75%);
+    font-family: Verdana, "Dejavu Sans", sans-serif;
+}
+
+.light-pink.large {
+    font-size: 24px;
+}
+
+#blue {
+    color: blue;
+    font-size: 36px;
+}
+
+#green {
+    background-color: hsl(120, 100%, 75%);
+    font-size: 24px;
+    font-weight: bold;
+}
