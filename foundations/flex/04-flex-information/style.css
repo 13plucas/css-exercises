@@ -4,12 +4,26 @@ body {
 
 img {
   width: 100px;
-  height: 100px;
+  height: auto;
 }
 
 .title {
   font-size: 36px;
   font-weight: 900;
+  text-align: center;
+  margin: 32px;
+}
+
+.content {
+  display: flex;
+  justify-content: center;
+  gap: 52px;
+  text-align: center;
+  margin: 32px;
+}
+
+.text {
+  max-width: 200px;
 }
 
 /* do not edit this footer */
